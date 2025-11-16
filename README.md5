@@ -1,0 +1,4 @@
+Для работы установите следующие переменные окружения:
+export YC_TOKEN="oauth_token"
+export YC_FOLDER_ID="folder_id"
+export YC_SUBNET_ID="subnet_id"
